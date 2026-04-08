@@ -1,0 +1,12 @@
+{
+    "api_key": "",
+    "base_url": "",
+    "language": "zh",
+    "temperature_generation": 0.7,
+    "temperatur_rm": 0.0,
+    "model_generation": "qwen3-4b",
+    "model_rm": "gpt-4.1-mini",
+    "local_model_path": "",
+    "disable_thinking": true,
+    "openai_reasoning_effort_when_disable": "none"
+}
